@@ -1,0 +1,688 @@
+{
+  "matched_records": 300,
+  "correctness_agreement_count": 219,
+  "correctness_disagreement_count": 81,
+  "error_type_counts": {
+    "Agreement": 219,
+    "Human Incorrect / Judge Correct": 37,
+    "Human Correct / Judge Incorrect": 43,
+    "Human Uncertain / Judge Incorrect": 1
+  },
+  "candidate_answer_length_analysis": {
+    "very_short_0_5": {
+      "n": 277,
+      "correctness_agreement": 0.7075812274368231,
+      "quality_mae": 1.2671480144404332
+    },
+    "medium_16_40": {
+      "n": 3,
+      "correctness_agreement": 1.0,
+      "quality_mae": 0.3333333333333333
+    },
+    "short_6_15": {
+      "n": 20,
+      "correctness_agreement": 1.0,
+      "quality_mae": 0.15
+    }
+  },
+  "note": "Length buckets are descriptive error analysis, not causal evidence of verbosity bias. A controlled experiment is needed to test bias.",
+  "error_examples": {
+    "Human Incorrect / Judge Correct": [
+      {
+        "id": "56de17f9cffd8e1900b4b5e0",
+        "question": "Who was Margaret's brother?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The context states that King Malcolm III of Scotland married Edgar's sister Margaret, implying that Edgar is Margaret's brother. The reference answer confirms this, so the candidate answer is correct."
+      },
+      {
+        "id": "5705fd8475f01819005e7843",
+        "question": "The region spans which mountains other than the Transverse ranges?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The context explicitly mentions that the region spans the Transverse and Peninsular Ranges, so the Peninsular Ranges are confirmed as the correct answer."
+      },
+      {
+        "id": "57107932a58dae1900cd69cc",
+        "question": "What was the name of the first Huguenot church in the New World?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, the first Huguenot church in the New World was explicitly named 'L'Église française à la Nouvelle-Amsterdam', which matches the reference answer."
+      },
+      {
+        "id": "57111992b654c5140001fb43",
+        "question": "What early Huguenot Church was established in England?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, the French Protestant Church of London is explicitly mentioned as an early Huguenot Church established in England, which matches the reference answer."
+      },
+      {
+        "id": "5726722bdd62a815002e852c",
+        "question": "What is the number of plant species in economics and social interest?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the reference answer '438,000' is directly supported by the context, which states that 'an estimated 438,000 species of plants of economic and social interest have been registered in the region'."
+      },
+      {
+        "id": "5727ee372ca10214002d99ed",
+        "question": "Survivial is at the heart of what concept for workers?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, the correct answer is 'Necessity-based entrepreneurship', which is directly supported by the text explaining that survival needs drive necessity-based entrepreneurship."
+      },
+      {
+        "id": "5727ff083acd2414000df1ae",
+        "question": "What leads to lower income inequality?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the reference answer is supported by the context, which states that redistribution mechanisms such as social welfare programs lead to lower income inequality."
+      },
+      {
+        "id": "5728151b4b864d190016442b",
+        "question": "Browlee also applies that civil disobedience is okay regarding?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the reference answers clearly indicate that civil disobedience is justified against international organizations and foreign governments, as well as non-governmental agencies, based on the principle of challenging the legal system."
+      },
+      {
+        "id": "5728ebcb3acd2414000e01d9",
+        "question": "What is an important personal decision for civil disobedients?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the reference answer clearly states that an important personal decision for civil disobedients is whether or not to plead guilty, which is directly supported by the context."
+      },
+      {
+        "id": "5728ec6a4b864d19001650ab",
+        "question": "What was the civil disobedience performed at the test site?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the context clearly states that the civil disobedience performed at the test site was when 13 protesters attempted to enter the test site, which is directly supported by the reference answers."
+      },
+      {
+        "id": "5728fb6a1d04691400778ef6",
+        "question": "Why should disobedience by the general public be avoided?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the reference answers indicate that disobedience by the general public should be avoided because it would undermine the law by encouraging disobedience that is neither conscientious nor of social benefit. The context supports this reasoning."
+      },
+      {
+        "id": "572940973f37b319004781a6",
+        "question": "What did the IPCC apologize for?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the reference answer is directly supported by the context, which states the IPCC expressed regret for 'the poor application of well-established IPCC procedures in this instance'."
+      },
+      {
+        "id": "572a0b0b6aef0514001551f9",
+        "question": "Cytokine TBF-B suppresses the activity of what cell types?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the reference answer states that TGF-β suppresses macrophages and lymphocytes, which is directly supported by the context."
+      },
+      {
+        "id": "572f76d1b2c2fd1400568153",
+        "question": "What is the Dutch name for the Rhine?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context and reference answers, the Dutch name for the Rhine is clearly 'Rijn'."
+      },
+      {
+        "id": "572fd264b2c2fd14005684aa",
+        "question": "Why is the final bill passed to the Monarch?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, the final bill is passed to the Monarch for royal assent, which is the correct answer as per the reference answers."
+      },
+      {
+        "id": "573085ea8ab72b1400f9c54f",
+        "question": "what do conquering people pass down to native populations?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, the correct answer is that conquering people pass down the characteristics of the conquering peoples to native populations. This is explicitly stated in the context."
+      },
+      {
+        "id": "5a38bbe3a4b263001a8c18e7",
+        "question": "How did old oil affect motorists in many countries?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, old oil affected motorists by creating scarcity and leading to long lines at gas stations due to rationing."
+      },
+      {
+        "id": "5a38c6bca4b263001a8c1915",
+        "question": "Which country is most involved in nonviolent policy?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The context explicitly states that Japan was the country most dependent on Arab oil and that it was declared a 'nonfriendly' country by Saudi and Kuwaiti governments, indicating its involvement in nonviolent policy related to the Middle East."
+      },
+      {
+        "id": "5a3e539a378766001a00258c",
+        "question": "In which journal did five lead IPCC authors call for support of the IPCC?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, the correct answer is 'Nature' as the journal where five lead IPCC authors called for support of the IPCC."
+      },
+      {
+        "id": "5a550f98134fea001a0e189e",
+        "question": "X.25 had a simpler what?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, X.25 had a simpler host interface with less functionality compared to the datagram model, which is directly supported by the text."
+      },
+      {
+        "id": "5a551328134fea001a0e18d7",
+        "question": "What work was completed at Dartmouth? ",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The context explicitly states that Kemney's work at Dartmouth was used to develop a time-sharing system, which was part of the data network designed to connect GE's centers. This directly answers the question about the work completed at Dartmouth."
+      },
+      {
+        "id": "5a551d87134fea001a0e1944",
+        "question": "What did Telecom Australia start? ",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, Telecom Australia started AUSTPAC, an Australian public X.25 network."
+      },
+      {
+        "id": "5a6ced7d4eec6b001a80a6e3",
+        "question": "What is the maximum distance between a patient's home and the nearest pharmacy that allows a physician in Austria to give out medicine?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The context explicitly states that in Austria, a general physician can dispense medicine if the nearest pharmacy is more than 4 kilometers away, which directly answers the question."
+      },
+      {
+        "id": "5a838f74e60761001a2eb7cf",
+        "question": "How does the larvae develop?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the context clearly states that larvae development varies: in most species, juveniles gradually develop into adults, while in some groups like platyctenids, juveniles undergo a more radical metamorphosis to become adults."
+      },
+      {
+        "id": "5a8942233b2508001a72a568",
+        "question": "How many bits are often in the primes used for RSA private key cryptography algorithms?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The context explicitly states that 512-bit primes are frequently used for RSA, which directly answers the question."
+      },
+      {
+        "id": "5a8944653b2508001a72a57c",
+        "question": "What does it mean for a knot to be considered a p element?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the context clearly states that a prime knot is indecomposable and cannot be written as the knot sum of two nontrivial knots. This directly answers the question about what it means for a knot to be considered a p element (prime element)."
+      },
+      {
+        "id": "5acfea4977cf76001a686478",
+        "question": "The Brotherhood was the only opposition group outside of Egypt able to do what during elections?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, the Brotherhood was the only opposition group in Egypt able to field candidates during elections, which directly answers the question."
+      },
+      {
+        "id": "5ad0475c77cf76001a686f86",
+        "question": "What business districts does the San Bernardino area maintain?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer correctly identifies the business districts maintained by the San Bernardino area as Downtown San Bernardino, Hospitality Business/Financial Centre, and University Town, which are supported by the context."
+      },
+      {
+        "id": "5ad2434fd7d075001a4289d7",
+        "question": "What publication printed that the wealthiest 1% have more money than those in the bottom 99%?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the context clearly states that the New York Times published the claim that the wealthiest 1% have more money than those in the bottom 99%."
+      },
+      {
+        "id": "5ad26103d7d075001a428fee",
+        "question": "Who constructed an experiment where stones and rocks were rolled down an incline?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, the correct answer is Galileo Galilei, who constructed the experiment with stones and cannonballs rolled down an incline."
+      },
+      {
+        "id": "5ad2772cd7d075001a42953f",
+        "question": "What notion causes one to deal with classical variables instead of operators?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The context explicitly states that the notion of 'force' keeps its meaning in quantum mechanics, but one deals with operators instead of classical variables. This directly answers the question."
+      },
+      {
+        "id": "5ad3cab2604f3c001a3ff0e7",
+        "question": "What were manufacturing techniques used as a source of?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, manufacturing techniques were used as a source of improvements in engine design, leading to more efficient, smaller, faster, or more powerful engines."
+      },
+      {
+        "id": "5ad3d4db604f3c001a3ff2b2",
+        "question": "Where are high-pressure engines based?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The context states that Energiprojekt AB in Sweden has made progress in using modern materials for high-pressure engines, implying that high-pressure engines are based in Sweden."
+      },
+      {
+        "id": "5ad402f1604f3c001a3ffd69",
+        "question": "What did Kublai's government not balance between?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is missing, but based on the context, Kublai's government did not balance between preserving Mongol interests and satisfying Chinese demands, as it was a compromise between these two forces."
+      },
+      {
+        "id": "5ad4da795b96ef001a10a3e7",
+        "question": "What was the name of the infamous German Heroic prison?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The context explicitly mentions Pawiak as the infamous German Gestapo prison, which directly answers the question."
+      },
+      {
+        "id": "5ad4fbeb5b96ef001a10a885",
+        "question": "What have Bloc's sidewalks and sanitation facilities done?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is empty, but the context clearly states that sanitation facilities in Warsaw have improved markedly due to economic growth and EU funding."
+      },
+      {
+        "id": "5ad5036c5b96ef001a10a984",
+        "question": "Where can a tribute to the fall of Katyn be found?",
+        "candidate_answer": "",
+        "human_label": "Incorrect",
+        "judge_label": "Correct",
+        "judge_rationale": "The candidate answer is not provided, but the context clearly states that a tribute to the fall of Katyn can be found in the Katyń Museum."
+      }
+    ],
+    "Human Correct / Judge Incorrect": [
+      {
+        "id": "5a0c7fb2f5590b0018dab445",
+        "question": "Among the smallest predatory creatures are the black Caiman and what?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context mentions the black caiman among the largest predatory creatures, but does not list another smallest predatory creature."
+      },
+      {
+        "id": "5a0c9275f5590b0018dab46d",
+        "question": "How many metric tons of carbon are believed to be released from the Amazon rain forest each year?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, so it does not address the question. The context provides information about carbon storage and accumulation rates in the Amazon, but the candidate answer fails to provide any numerical estimate of annual carbon release."
+      },
+      {
+        "id": "5a0c93b9f5590b0018dab476",
+        "question": "Simulation of what is consistent across different models?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question about what is consistent across different models."
+      },
+      {
+        "id": "5a1c8c34b4fb5d00187146b6",
+        "question": "What is concentrated in the coldest months of the year?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context indicates that seasonal rainfall is concentrated in the warmest months (May through September), implying that rainfall, not other factors, is concentrated in the warmest months, not the coldest."
+      },
+      {
+        "id": "5a2c30dabfd06b001a5aea2d",
+        "question": "When did Sky announce the total number of homes with Sky+HD was 3,222,000?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, which is incorrect as the context clearly states that Sky announced the total number of homes with Sky+HD was 4,222,000 on 31 March 2012."
+      },
+      {
+        "id": "5a2c3a5cbfd06b001a5aea7d",
+        "question": "What is the name brand of the video recorder that BSkyB never sold?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context does not mention any video recorder brand that BSkyB never sold, so the answer is incorrect and unsupported."
+      },
+      {
+        "id": "5a2ecbe9a83784001a7d2495",
+        "question": "In what year was the Haensch study released?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information about the release year of the Haensch study. The context does not mention the Haensch study or its release year, so the question cannot be answered based on the provided information."
+      },
+      {
+        "id": "5a2ed246a83784001a7d24e4",
+        "question": "What percentage of people died during the Great Plague of London in 1665?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, indicating no attempt to answer the question. The context does not provide the percentage of people who died during the Great Plague of London in 1665."
+      },
+      {
+        "id": "5a38b07ca4b263001a8c18a0",
+        "question": "What did Egypt say that Iran increased the price of wheat they sell by?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty and does not address the question. The context does not mention Egypt commenting on Iran increasing the price of wheat; instead, it is the Shah of Iran who criticizes Western nations for increasing the price of wheat they sell to Iran."
+      },
+      {
+        "id": "5a38c34ea4b263001a8c190e",
+        "question": "What did British Ambassador Lord Cromer order due to his worry about US mid East actions?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, so it does not address the question. The context indicates that British Prime Minister Edward Heath ordered a British intelligence estimate of U.S. intentions, not Lord Cromer."
+      },
+      {
+        "id": "5a5817e3770dc0001aeeffed",
+        "question": "What do outcrop samples help magnetic stratigraphers to date?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context clearly states that magnetic stratigraphers look for magnetic reversals in igneous rock units to date rocks, but the candidate answer fails to provide this information."
+      },
+      {
+        "id": "5a581e5d770dc0001aef000d",
+        "question": "What memoir did William Smith write that was published in the Society's Transactions?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, indicating no attempt to answer the question. The context clearly states that William Smith's geological map of England antedates Maclure's work, but it does not mention any memoir written by William Smith published in the Society's Transactions."
+      },
+      {
+        "id": "5a58d33e3e1742001a15ce3c",
+        "question": "What are the different tectonic plates called?",
+        "candidate_answer": "asthenosphere",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer incorrectly identifies the asthenosphere as the tectonic plates. The context clearly states that tectonic plates are parts of the lithosphere, not the asthenosphere."
+      },
+      {
+        "id": "5a5929d33e1742001a15cfc2",
+        "question": "What are taken from the laboratory into the field?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, so it does not address the question. The context clearly states that stratigraphers take data from geophysical surveys and well logs into the field, but the candidate answer provides no information."
+      },
+      {
+        "id": "5a63888168151a001a922340",
+        "question": "What percentage of Victorians are Christian Scientists?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, indicating no attempt to answer the question. The context does not provide information about the percentage of Victorians who are Christian Scientists."
+      },
+      {
+        "id": "5a6395e668151a001a9223a3",
+        "question": "What is temperature does Hopetoun average in Feburary?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, so it does not address the question. The context mentions that the highest maximum temperature in Hopetoun was 48.8 °C on 7 February 2009, but it does not provide the average temperature for February."
+      },
+      {
+        "id": "5a6790dbf038b7001ab0c2ce",
+        "question": "What denomination insists that students must also be a member of the founding church?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, so it does not address the question. The context does not mention any denomination that insists students must be a member of the founding church."
+      },
+      {
+        "id": "5a82025a31013a001a3350b5",
+        "question": "In what year did Henry Ware die?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information about the year Henry Ware died. The context does not mention the year of Henry Ware's death, so the answer cannot be determined from the given information."
+      },
+      {
+        "id": "5a8203d431013a001a3350c1",
+        "question": "What did Plato's perspective on science combine?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty and does not address the question. The context discusses Agassiz's perspective on science, which combined observation with intuition and the belief in grasping the 'divine plan,' but does not mention Plato's perspective on science directly."
+      },
+      {
+        "id": "5a82325231013a001a3352bb",
+        "question": "How much did students pay in total to go to Harvard in 2007?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, so it does not address the question. The context does not provide the total amount paid by students to go to Harvard in 2007, as it only discusses financial aid policies and grants, not the total tuition paid by students."
+      },
+      {
+        "id": "5a8251c231013a001a3353f1",
+        "question": "Who is a player on the Tampa Bay Buccaneers?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information. The context mentions several NFL players, including Ryan Fitzpatrick and Matt Birk, who are on the Tampa Bay Buccaneers, but the candidate answer does not address the question."
+      },
+      {
+        "id": "5a8942233b2508001a72a566",
+        "question": "What is one type of private key cryptography algorithm?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to answer the question."
+      },
+      {
+        "id": "5a8949463b2508001a72a5a2",
+        "question": "What are the points of quadratic objects?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty and does not address the question. The context discusses prime ideals and their role in arithmetic geometry and number theory, but does not mention quadratic objects or their points."
+      },
+      {
+        "id": "5acf7dcf77cf76001a684f7a",
+        "question": "Who is known as the poorest man in all history?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context does not mention anyone known as the poorest man in history."
+      },
+      {
+        "id": "5acf808877cf76001a685008",
+        "question": "During who's tenure was the University of Chicago Hospitals system destroyed?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, indicating no attempt to answer the question. The context does not mention the destruction of the University of Chicago Hospitals system, so the question cannot be answered based on the provided information."
+      },
+      {
+        "id": "5acf98ad77cf76001a6853c6",
+        "question": "Apart from its mathematics and postgraduate schools, what else doe the university run?",
+        "candidate_answer": "academic institutions and programs",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is too vague and does not specify the additional programs or institutions the university runs beyond mathematics and postgraduate schools. The context clearly lists several specific programs, such as the University of Chicago Laboratory Schools, Sonia Shankman Orthogenic School, and the University of Chicago Press, which the candidate answer fails to mention."
+      },
+      {
+        "id": "5acf9d3477cf76001a685512",
+        "question": "How many students enrolled at the College during the spring of 2014?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, so it does not provide any information to answer the question. The context does not mention the number of students enrolled at the College during the spring of 2014."
+      },
+      {
+        "id": "5acfeee177cf76001a686570",
+        "question": "What type of group is The non-Islamic State?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context clearly describes 'The Islamic State' as a jihadist extremist militant group, but the question asks about 'The non-Islamic State,' which is not addressed in the context."
+      },
+      {
+        "id": "5ad0285977cf76001a686c0d",
+        "question": "The Assembly Center was used to take what kind of photographs?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question about the type of photographs taken at the Assembly Center."
+      },
+      {
+        "id": "5ad041c477cf76001a686f0c",
+        "question": "How does the Scottish Parliament scrutinize the people?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty and does not address the question. The context clearly states that the Scottish Parliament scrutinizes the Government through procedures such as the First Minister's statement and questioning by MSPs."
+      },
+      {
+        "id": "5ad0457b77cf76001a686f6c",
+        "question": "Who was victorious in the 2005 UK election?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to answer the question. The context does not mention the outcome of the 2005 UK election."
+      },
+      {
+        "id": "5ad13dbb645df0001a2d1368",
+        "question": "What does the EU accept about the Court Justice?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty and does not address the question. The question asks what the EU accepts about the Court of Justice, and the context provides information about member states' reservations regarding the Court's authority over constitutional questions."
+      },
+      {
+        "id": "5ad158c0645df0001a2d182a",
+        "question": "What case did the Court state that Austria was allowed to hold places in Austrian schools exclusivity for Austrian students?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, so it does not address the question. The context clearly states that in Commission v Austria, the Court ruled that Austria could not restrict university places to Austrian students."
+      },
+      {
+        "id": "5ad25cced7d075001a428ec7",
+        "question": "What is the least important problem in the United States and elsewhere?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty and does not address the question. The context clearly states that rising inequality is the most important problem, implying that the least important problem is not directly mentioned or supported by the context."
+      },
+      {
+        "id": "5ad26103d7d075001a428fec",
+        "question": "The shortcomings of Aristotelian physics would not be corrected until the 16th century work of whom?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, which means it does not provide any information to answer the question. The context clearly states that the shortcomings of Aristotelian physics were corrected by Galileo Galilei in the 17th century."
+      },
+      {
+        "id": "5ad26a5fd7d075001a429318",
+        "question": "Pulling on an object on a frictional surface can result in what?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context explains that pulling (or pushing) on an object on a frictional surface can result in the object not moving due to static friction balancing the applied force."
+      },
+      {
+        "id": "5ad2909bd7d075001a429a9f",
+        "question": "What changed the Delta in the first half of the 20th Century?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context clearly states that the Delta Works changed the Delta in the second half of the 20th century, not the first half."
+      },
+      {
+        "id": "5ad2b1e1d7d075001a429f6b",
+        "question": "When did the Roman empire fall?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to answer the question. The context does not mention the fall of the Roman Empire, making the question impossible to answer based on the provided information."
+      },
+      {
+        "id": "5ad3bbcc604f3c001a3feed0",
+        "question": "What British General negotiated at Toronto?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context clearly states that General Amherst negotiated at Montreal, not Toronto, so the answer is incorrect."
+      },
+      {
+        "id": "5ad401f2604f3c001a3ffd41",
+        "question": "Who defeated Anglo-Norman forces during the third Crusade?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context does not mention who defeated the Anglo-Norman forces during the Third Crusade, so the answer cannot be determined from the given information."
+      },
+      {
+        "id": "5ad40397604f3c001a3ffd83",
+        "question": " What kinds of growth did Kublai discourage?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context clearly states that Kublai Khan promoted growth in commercial, scientific, and cultural areas, indicating he did not discourage such growth."
+      },
+      {
+        "id": "5ad4dd325b96ef001a10a4a9",
+        "question": "What is divided into five classes?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context clearly states that hypersensitivity is divided into four classes, not five, so the answer is incorrect."
+      },
+      {
+        "id": "5ad5501f5b96ef001a10ac93",
+        "question": "What variable is easy to establish in a framework for complexity classes?",
+        "candidate_answer": "",
+        "human_label": "Correct",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty and does not address the question. The context mentions that some complexity classes have complicated definitions, implying that certain variables may be easier to establish, but the candidate answer provides no information."
+      }
+    ],
+    "Human Uncertain / Judge Incorrect": [
+      {
+        "id": "5ad4f7895b96ef001a10a7f2",
+        "question": "Where does a pathogen come in direct contact with immune cells, antibodies and complement?",
+        "candidate_answer": "",
+        "human_label": "Uncertain",
+        "judge_label": "Incorrect",
+        "judge_rationale": "The candidate answer is empty, providing no information to address the question. The context clearly states that pathogens hide within host cells to avoid direct contact with immune cells, antibodies, and complement."
+      }
+    ]
+  },
+  "files": {
+    "detailed_csv": "data\\analysis\\llm_judge_error_analysis.csv"
+  }
+}

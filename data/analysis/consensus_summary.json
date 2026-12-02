@@ -1,0 +1,35 @@
+{
+  "total_items": 300,
+  "disagreement_items_adjudicated": 98,
+  "non_disputed_items_retained_from_annotator_agreement": 202,
+  "consensus_correctness_counts": {
+    "1": 252,
+    "0": 47,
+    "None": 1
+  },
+  "consensus_status_counts": {
+    "correct": 151,
+    "abstained_incorrectly": 40,
+    "abstained_correctly": 101,
+    "incorrect": 7,
+    "uncertain": 1
+  },
+  "consensus_quality_distribution": {
+    "5": 237,
+    "1": 45,
+    "4": 11,
+    "3": 6,
+    "2": 1
+  },
+  "mean_quality": 4.3133,
+  "adjudicated_disagreement_correctness_counts": {
+    "1": 75,
+    "0": 23
+  },
+  "adjudicated_disagreement_quality_distribution": {
+    "5": 68,
+    "4": 7,
+    "1": 22,
+    "3": 1
+  }
+}

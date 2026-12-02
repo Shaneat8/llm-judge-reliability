@@ -1,0 +1,39 @@
+{
+  "experiment": "Repeatability",
+  "model": "qwen3:8b",
+  "prompt_version": "baseline_v1",
+  "matched_records": 300,
+  "pairwise_comparisons": {
+    "run_1_vs_run_2": {
+      "n": 300,
+      "correctness_exact_agreement": 1.0,
+      "correctness_cohen_kappa": 1.0,
+      "quality_n": 300,
+      "quality_exact_agreement": 1.0,
+      "quality_mae": 0.0
+    },
+    "run_1_vs_run_3": {
+      "n": 300,
+      "correctness_exact_agreement": 1.0,
+      "correctness_cohen_kappa": 1.0,
+      "quality_n": 300,
+      "quality_exact_agreement": 1.0,
+      "quality_mae": 0.0
+    },
+    "run_2_vs_run_3": {
+      "n": 300,
+      "correctness_exact_agreement": 1.0,
+      "correctness_cohen_kappa": 1.0,
+      "quality_n": 300,
+      "quality_exact_agreement": 1.0,
+      "quality_mae": 0.0
+    }
+  },
+  "all_three_runs": {
+    "correctness_exact_consistency": 1.0,
+    "quality_exact_consistency": 1.0,
+    "correctness_identical_count": 300,
+    "quality_identical_count": 300,
+    "questions_with_any_disagreement": 0
+  }
+}

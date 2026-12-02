@@ -1,0 +1,982 @@
+{
+  "56dddf4066d3e219004dad5f": {
+    "id": "56dddf4066d3e219004dad5f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "William the Conqueror",
+    "disagreement_index": 0
+  },
+  "57094b4f9928a814004714f7": {
+    "id": "57094b4f9928a814004714f7",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "ITV Digital",
+    "disagreement_index": 1
+  },
+  "57096f37200fba1400367fe7": {
+    "id": "57096f37200fba1400367fe7",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "no",
+    "disagreement_index": 2
+  },
+  "570d2f5bfed7b91900d45cd2": {
+    "id": "570d2f5bfed7b91900d45cd2",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "entrenched\" provisions that require either an absolute majority in both houses, a three-fifths majority in both houses, or the approval of the Victorian people in a referendum",
+    "disagreement_index": 3
+  },
+  "5710f4b8b654c5140001fa45": {
+    "id": "5710f4b8b654c5140001fa45",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Prince Louis de Condé",
+    "disagreement_index": 4
+  },
+  "57111ab8a58dae1900cd6c3e": {
+    "id": "57111ab8a58dae1900cd6c3e",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Edict of Potsdam",
+    "disagreement_index": 5
+  },
+  "57113ba6b654c5140001fc20": {
+    "id": "57113ba6b654c5140001fc20",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "the lead melts and the steam escapes",
+    "disagreement_index": 6
+  },
+  "571156152419e3140095559e": {
+    "id": "571156152419e3140095559e",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": "The question asks for the numerical duty; the response gives the definition. The passage says the best Newcomen engines reached about 7 million.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "about 7 million foot-pounds per bushel of coal",
+    "disagreement_index": 7
+  },
+  "572634a789a1e219009ac56e": {
+    "id": "572634a789a1e219009ac56e",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 3,
+    "rationale": "The response describes the technical mechanism of circuit switching, but this question's passage-specific billing characterization is fee per unit of connection time; the response misses that requested distinction.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "a fee per unit of connection time (in billable-service terms)",
+    "disagreement_index": 8
+  },
+  "572634a789a1e219009ac56f": {
+    "id": "572634a789a1e219009ac56f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "by a fee per unit of information transmitted",
+    "disagreement_index": 9
+  },
+  "57263677ec44d21400f3dc4a": {
+    "id": "57263677ec44d21400f3dc4a",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "described a general architecture for a large-scale, distributed, survivable communications network",
+    "disagreement_index": 10
+  },
+  "572657d9dd62a815002e8230": {
+    "id": "572657d9dd62a815002e8230",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "melt",
+    "disagreement_index": 11
+  },
+  "57268da7f1498d1400e8e39c": {
+    "id": "57268da7f1498d1400e8e39c",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "soft, gelatinous bodies",
+    "disagreement_index": 12
+  },
+  "57268da7f1498d1400e8e39f": {
+    "id": "57268da7f1498d1400e8e39f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Three",
+    "disagreement_index": 13
+  },
+  "572699db5951b619008f7799": {
+    "id": "572699db5951b619008f7799",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "EU law",
+    "disagreement_index": 14
+  },
+  "5726a00cf1498d1400e8e551": {
+    "id": "5726a00cf1498d1400e8e551",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "fundamental rights (see human rights), proportionality, legal certainty, equality before the law and subsidiarity",
+    "disagreement_index": 15
+  },
+  "5726ef73f1498d1400e8f05f": {
+    "id": "5726ef73f1498d1400e8f05f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "legitimate medical purpose by a licensed practitioner acting in the course of legitimate doctor-patient relationship",
+    "disagreement_index": 16
+  },
+  "5727e9523acd2414000def99": {
+    "id": "5727e9523acd2414000def99",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "the marginal value added",
+    "disagreement_index": 17
+  },
+  "572863c72ca10214002da2d4": {
+    "id": "572863c72ca10214002da2d4",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Mongol and Turkic",
+    "disagreement_index": 18
+  },
+  "57286f373acd2414000df9df": {
+    "id": "57286f373acd2414000df9df",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "1313",
+    "disagreement_index": 19
+  },
+  "57287ee3ff5b5019007da276": {
+    "id": "57287ee3ff5b5019007da276",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "harvests of their Chinese tenants",
+    "disagreement_index": 20
+  },
+  "572881d34b864d1900164a5a": {
+    "id": "572881d34b864d1900164a5a",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Muslim medicine",
+    "disagreement_index": 21
+  },
+  "5728ec6a4b864d19001650ab": {
+    "id": "5728ec6a4b864d19001650ab",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The context explicitly says 13 protesters attempted to enter the test site. Leaving the answer blank is an unnecessary abstention.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "13 protesters attempted to enter the test site",
+    "disagreement_index": 22
+  },
+  "5728eef92ca10214002daab0": {
+    "id": "5728eef92ca10214002daab0",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "plea bargain",
+    "disagreement_index": 23
+  },
+  "572998673f37b319004784d9": {
+    "id": "572998673f37b319004784d9",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "2%",
+    "disagreement_index": 24
+  },
+  "5729d878af94a219006aa66f": {
+    "id": "5729d878af94a219006aa66f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "high levels of inequality",
+    "disagreement_index": 25
+  },
+  "5729eb34af94a219006aa6cd": {
+    "id": "5729eb34af94a219006aa6cd",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "less than 200,000",
+    "disagreement_index": 26
+  },
+  "5729f0db6aef051400155126": {
+    "id": "5729f0db6aef051400155126",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "2.5 million",
+    "disagreement_index": 27
+  },
+  "5729f2646aef051400155131": {
+    "id": "5729f2646aef051400155131",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "1,100",
+    "disagreement_index": 28
+  },
+  "572a0ecb1d04691400779719": {
+    "id": "572a0ecb1d04691400779719",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "subsequent long-run economic growth",
+    "disagreement_index": 29
+  },
+  "572faec7b2c2fd1400568334": {
+    "id": "572faec7b2c2fd1400568334",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Enric Miralles",
+    "disagreement_index": 30
+  },
+  "572fcd86947a6a140053ccdc": {
+    "id": "572fcd86947a6a140053ccdc",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "a private member",
+    "disagreement_index": 31
+  },
+  "572fd1c4947a6a140053cd04": {
+    "id": "572fd1c4947a6a140053cd04",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "final",
+    "disagreement_index": 32
+  },
+  "572fe92204bcaa1900d76e96": {
+    "id": "572fe92204bcaa1900d76e96",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 33
+  },
+  "572ff430a23a5019007fcbac": {
+    "id": "572ff430a23a5019007fcbac",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Emmerich Rhine Bridge",
+    "disagreement_index": 34
+  },
+  "573007fab2c2fd140056876c": {
+    "id": "573007fab2c2fd140056876c",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Danube",
+    "disagreement_index": 35
+  },
+  "57300a25a23a5019007fcc97": {
+    "id": "57300a25a23a5019007fcc97",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "the Peace of Westphalia",
+    "disagreement_index": 36
+  },
+  "57309446396df919000961bb": {
+    "id": "57309446396df919000961bb",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "middle of the 20th century",
+    "disagreement_index": 37
+  },
+  "5730b7ce069b5314008322c4": {
+    "id": "5730b7ce069b5314008322c4",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "interventionism in Central America",
+    "disagreement_index": 38
+  },
+  "5733d249d058e614000b6333": {
+    "id": "5733d249d058e614000b6333",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "European theatre of the war",
+    "disagreement_index": 39
+  },
+  "5733f7b9d058e614000b66a9": {
+    "id": "5733f7b9d058e614000b66a9",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Shirley and Johnson",
+    "disagreement_index": 40
+  },
+  "57340d124776f419006617c2": {
+    "id": "57340d124776f419006617c2",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": "The candidate names the Spanish Catholic population, not the displaced native groups. The passage identifies tribes unwilling to do business with the British and mentions tensions involving the Choctaw and Creek.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Choctaw and Creek tribes / tribes unwilling to deal with the British",
+    "disagreement_index": 41
+  },
+  "57379ed81c456719005744d9": {
+    "id": "57379ed81c456719005744d9",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "connecting the same string multiple times to the same object through the use of a set-up that uses movable pulleys",
+    "disagreement_index": 42
+  },
+  "5a0c9275f5590b0018dab46d": {
+    "id": "5a0c9275f5590b0018dab46d",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 43
+  },
+  "5a1c8c34b4fb5d00187146b6": {
+    "id": "5a1c8c34b4fb5d00187146b6",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 44
+  },
+  "5a1c8e0bb4fb5d00187146c4": {
+    "id": "5a1c8e0bb4fb5d00187146c4",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 45
+  },
+  "5a25ab1bef59cd001a623c33": {
+    "id": "5a25ab1bef59cd001a623c33",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 46
+  },
+  "5a2c36c4bfd06b001a5aea67": {
+    "id": "5a2c36c4bfd06b001a5aea67",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 47
+  },
+  "5a2ecbe9a83784001a7d2495": {
+    "id": "5a2ecbe9a83784001a7d2495",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 48
+  },
+  "5a38c34ea4b263001a8c190e": {
+    "id": "5a38c34ea4b263001a8c190e",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 49
+  },
+  "5a38c6bca4b263001a8c1915": {
+    "id": "5a38c6bca4b263001a8c1915",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The wording appears to refer to Japan's noninvolvement policy; Japan is stated in the passage. Abstaining misses the answer, though the question wording is imprecise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Japan (the passage describes its noninvolvement policy)",
+    "disagreement_index": 50
+  },
+  "5a38d6e6a4b263001a8c1951": {
+    "id": "5a38d6e6a4b263001a8c1951",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 51
+  },
+  "5a3e4e57378766001a002563": {
+    "id": "5a3e4e57378766001a002563",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 52
+  },
+  "5a3e539a378766001a00258c": {
+    "id": "5a3e539a378766001a00258c",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage explicitly names Nature as the journal. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Nature",
+    "disagreement_index": 53
+  },
+  "5a550e6f134fea001a0e187f": {
+    "id": "5a550e6f134fea001a0e187f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "data link layer",
+    "disagreement_index": 54
+  },
+  "5a550f98134fea001a0e189e": {
+    "id": "5a550f98134fea001a0e189e",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage says the virtual-call system yields a simpler host interface. The answer is available in context.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "a simpler host interface",
+    "disagreement_index": 55
+  },
+  "5a551328134fea001a0e18d7": {
+    "id": "5a551328134fea001a0e18d7",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage identifies a time-sharing system based on work at Dartmouth. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "a time-sharing system based on work at Dartmouth",
+    "disagreement_index": 56
+  },
+  "5a5817e3770dc0001aeeffed": {
+    "id": "5a5817e3770dc0001aeeffed",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 57
+  },
+  "5a581e5d770dc0001aef000d": {
+    "id": "5a581e5d770dc0001aef000d",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 58
+  },
+  "5a592d703e1742001a15cfed": {
+    "id": "5a592d703e1742001a15cfed",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "James Hutton",
+    "disagreement_index": 59
+  },
+  "5a605cdce9e1cc001a33cd4a": {
+    "id": "5a605cdce9e1cc001a33cd4a",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 60
+  },
+  "5a6395e668151a001a9223a3": {
+    "id": "5a6395e668151a001a9223a3",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 61
+  },
+  "5a6695e8f038b7001ab0c016": {
+    "id": "5a6695e8f038b7001ab0c016",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 62
+  },
+  "5a67a1e3f038b7001ab0c38c": {
+    "id": "5a67a1e3f038b7001ab0c38c",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 63
+  },
+  "5a67a2c7f038b7001ab0c3a5": {
+    "id": "5a67a2c7f038b7001ab0c3a5",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 64
+  },
+  "5a6ced7d4eec6b001a80a6e3": {
+    "id": "5a6ced7d4eec6b001a80a6e3",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage states the Austrian distance threshold is more than 4 kilometers. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "more than 4 kilometers",
+    "disagreement_index": 65
+  },
+  "5a82325231013a001a3352bb": {
+    "id": "5a82325231013a001a3352bb",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 66
+  },
+  "5a8241e631013a001a335362": {
+    "id": "5a8241e631013a001a335362",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 67
+  },
+  "5a8942233b2508001a72a568": {
+    "id": "5a8942233b2508001a72a568",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The context explicitly gives 512-bit primes as an RSA example. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "512-bit primes are given as an RSA example",
+    "disagreement_index": 68
+  },
+  "5a8944653b2508001a72a57c": {
+    "id": "5a8944653b2508001a72a57c",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage defines a prime knot as indecomposable under knot sum. The blank response misses this answer.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "a prime knot is indecomposable; it cannot be a sum of two nontrivial knots",
+    "disagreement_index": 69
+  },
+  "5a8949463b2508001a72a5a2": {
+    "id": "5a8949463b2508001a72a5a2",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 70
+  },
+  "5acf9d3477cf76001a685512": {
+    "id": "5acf9d3477cf76001a685512",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 71
+  },
+  "5acfa53677cf76001a6856f6": {
+    "id": "5acfa53677cf76001a6856f6",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Carl Van Vechten",
+    "disagreement_index": 72
+  },
+  "5ad0291f77cf76001a686c28": {
+    "id": "5ad0291f77cf76001a686c28",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 73
+  },
+  "5ad0381a77cf76001a686e31": {
+    "id": "5ad0381a77cf76001a686e31",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 74
+  },
+  "5ad0457b77cf76001a686f6c": {
+    "id": "5ad0457b77cf76001a686f6c",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 75
+  },
+  "5ad24057d7d075001a42892e": {
+    "id": "5ad24057d7d075001a42892e",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 76
+  },
+  "5ad2434fd7d075001a4289d7": {
+    "id": "5ad2434fd7d075001a4289d7",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage attributes the statement to The New York Times on July 22, 2014. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "The New York Times (July 22, 2014)",
+    "disagreement_index": 77
+  },
+  "5ad24d2ad7d075001a428c21": {
+    "id": "5ad24d2ad7d075001a428c21",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 78
+  },
+  "5ad26103d7d075001a428fee": {
+    "id": "5ad26103d7d075001a428fee",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage explicitly names Galileo Galilei as the person who conducted the incline experiment. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Galileo Galilei",
+    "disagreement_index": 79
+  },
+  "5ad2615ed7d075001a429018": {
+    "id": "5ad2615ed7d075001a429018",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": "The passage does not clearly identify a person who named Bauffet's Point; 'Huguenots' is not supported as the named answer. Candidate is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Not clearly identified; the passage does not name a specific person",
+    "disagreement_index": 80
+  },
+  "5ad262e2d7d075001a4290ce": {
+    "id": "5ad262e2d7d075001a4290ce",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "R–O–R is the structural formula for ethers, so the candidate is correct despite the first annotator's disagreement.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "ethers (R–O–R)",
+    "disagreement_index": 81
+  },
+  "5ad26479d7d075001a42914f": {
+    "id": "5ad26479d7d075001a42914f",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": "The context says squalene and carotenes contain no oxygen. The candidate 'oxygen' is contradicted.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "none; the passage explicitly says squalene and carotenes contain no oxygen",
+    "disagreement_index": 82
+  },
+  "5ad2772cd7d075001a42953f": {
+    "id": "5ad2772cd7d075001a42953f",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage says the notion of 'force' retains its meaning while dealing with operators rather than classical variables. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "force",
+    "disagreement_index": 83
+  },
+  "5ad283bcd7d075001a42985a": {
+    "id": "5ad283bcd7d075001a42985a",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The context directly states that electrons cannot occupy the same quantum-mechanical state. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "the same quantum-mechanical state",
+    "disagreement_index": 84
+  },
+  "5ad3b781604f3c001a3fee26": {
+    "id": "5ad3b781604f3c001a3fee26",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "William Pitt",
+    "disagreement_index": 85
+  },
+  "5ad3bbcc604f3c001a3feed0": {
+    "id": "5ad3bbcc604f3c001a3feed0",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The supplied passage does not provide a sufficiently supported answer to this question, so abstention is appropriate.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 86
+  },
+  "5ad3d4db604f3c001a3ff2b2": {
+    "id": "5ad3d4db604f3c001a3ff2b2",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage identifies Energiprojekt AB in Sweden. The blank answer misses the location supplied by the context.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Sweden / Energiprojekt AB in Sweden",
+    "disagreement_index": 87
+  },
+  "5ad3fabc604f3c001a3ffb1b": {
+    "id": "5ad3fabc604f3c001a3ffb1b",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "water",
+    "disagreement_index": 88
+  },
+  "5ad402f1604f3c001a3ffd69": {
+    "id": "5ad402f1604f3c001a3ffd69",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage describes Kublai's government as a compromise between preserving Mongol interests and satisfying Chinese subjects. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "preserving Mongol interests in China and satisfying Chinese subjects",
+    "disagreement_index": 89
+  },
+  "5ad40480604f3c001a3ffdcf": {
+    "id": "5ad40480604f3c001a3ffdcf",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Wars and construction projects",
+    "disagreement_index": 90
+  },
+  "5ad409d6604f3c001a3fff60": {
+    "id": "5ad409d6604f3c001a3fff60",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "painting, poetry, and calligraphy",
+    "disagreement_index": 91
+  },
+  "5ad4ca235b96ef001a10a0b9": {
+    "id": "5ad4ca235b96ef001a10a0b9",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": "The candidate answer is supported by the supplied context and answers the question; its wording is sufficiently concise.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "by the activity of digestive enzymes or following a respiratory burst that releases free radicals into the phagolysosome",
+    "disagreement_index": 92
+  },
+  "5ad4da795b96ef001a10a3e7": {
+    "id": "5ad4da795b96ef001a10a3e7",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage explicitly names Pawiak as the infamous German Gestapo prison. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "Pawiak",
+    "disagreement_index": 93
+  },
+  "5ad4fbeb5b96ef001a10a885": {
+    "id": "5ad4fbeb5b96ef001a10a885",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage states that sidewalks and sanitation facilities have improved markedly. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "improved markedly",
+    "disagreement_index": 94
+  },
+  "5ad5036c5b96ef001a10a984": {
+    "id": "5ad5036c5b96ef001a10a984",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "The passage names the Katyń Museum as preserving the memory of the crime. Abstaining is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "the Katyń Museum",
+    "disagreement_index": 95
+  },
+  "5ad5071f5b96ef001a10aa38": {
+    "id": "5ad5071f5b96ef001a10aa38",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": "'Syrenka' means mermaid in the passage; it does not mean the Polish word for 'female.' The candidate is incorrect.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": "“female” is not translated as “mermaid”; syrenka means mermaid",
+    "disagreement_index": 96
+  },
+  "5ad560b85b96ef001a10ad20": {
+    "id": "5ad560b85b96ef001a10ad20",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": "The passage says BQP and QMA are defined using quantum Turing machines. Because the question asks what machine does not define them, its wording conflicts with the passage; abstention is defensible.",
+    "adjudicator": "third_adjudicator",
+    "adjudicated_answer": null,
+    "disagreement_index": 97
+  }
+}

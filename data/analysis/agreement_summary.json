@@ -1,0 +1,12 @@
+{
+  "annotator_1_count": 300,
+  "annotator_2_count": 300,
+  "common_questions": 300,
+  "correctness_exact_agreement": 0.84,
+  "correctness_cohen_kappa": 0.44568481022403583,
+  "quality_exact_agreement": 0.6933333333333334,
+  "quality_quadratic_weighted_kappa": 0.5614347222716436,
+  "quality_mean_absolute_difference": 0.6166666666666667,
+  "correctness_disagreement_count": 48,
+  "quality_disagreement_count": 92
+}
