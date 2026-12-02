@@ -17,3 +17,5 @@ tqdm>=4.66,<5
 # Notebook and visualization support
 matplotlib>=3.8,<4
 seaborn>=0.13,<1
+
+pytest

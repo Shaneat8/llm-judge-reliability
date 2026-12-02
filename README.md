@@ -1,4 +1,4 @@
-﻿
+
 # Reliability and Bias Analysis of LLM-as-a-Judge for Question Answering Evaluation
 
 ## 1. Project Overview
@@ -222,6 +222,41 @@ The experiment indicates that the judge's self-reported confidence was not infor
 
 The accuracy result should not be interpreted as a direct improvement over the baseline because the confidence instruction changed the prompt, and the evaluation excludes the uncertain human label.
 
+## 6. Visual Results
+
+### Baseline Confusion Matrix
+
+![Baseline confusion matrix](figures/baseline_confusion_matrix.png)
+
+The matrix compares the baseline judge's predictions with human consensus across all 300 examples.
+
+### Prompt Sensitivity
+
+![Prompt sensitivity accuracy](figures/prompt_sensitivity_accuracy.png)
+
+The baseline prompt performed better than the rubric-based and concise alternatives. Accuracy is calculated over 299 evaluable examples, excluding the one uncertain consensus label.
+
+![Prompt sensitivity changes](figures/prompt_sensitivity_changes.png)
+
+The figure shows how often correctness and quality predictions changed between prompt formulations.
+
+### Verbosity and Presentation
+
+![Verbosity experiment](figures/verbosity_experiment.png)
+
+The judge's quality ratings were largely unchanged under the fixed presentation wrapper, while correctness changed for two examples.
+
+### Confidence Distribution
+
+The confidence experiment is included here as a supplementary result because all evaluable predictions received the maximum confidence score.
+
+<details>
+<summary>View confidence distribution</summary>
+
+![Confidence distribution](figures/confidence_distribution.png)
+
+</details>
+
 ## 6. Overall Findings
 
 The experiments reveal several important characteristics of the LLM-as-a-Judge system.
@@ -284,9 +319,9 @@ Ensure Ollama is running before executing the judge scripts.
 - `data/`: Dataset, processed examples, annotations, and analysis data.
 - `scripts/`: Data preparation and annotation utilities.
 - `experiments/`: Individual experiments and their scripts.
-- `results/`: Tables, figures, and experiment summaries.
+- `figures/`: Generated figures for the experimental results.
 - `configs/`: Experiment configurations.
-- `docs/`: Annotation guidelines and experimental protocol.
+- `docs/`: Annotation guidelines, experimental protocol, and results summary.
 - `tests/`: Project tests.
 
 ## 10. Research Scope
@@ -298,4 +333,3 @@ The completed experiments cover baseline agreement with human judgments, repeata
 The results show that deterministic and repeatable judgments can still disagree with human evaluations. They also show that prompt formulation can affect evaluation outcomes, while the tested fixed verbosity manipulation had limited impact.
 
 The findings are limited to the selected dataset, model, prompts, and experimental conditions. Further experiments with larger samples, additional judge models, and alternative uncertainty estimation methods would be needed to establish broader conclusions.
-g
