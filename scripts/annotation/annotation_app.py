@@ -14,7 +14,7 @@ import streamlit as st
 # 1. PATHS AND CONFIGURATION
 # ==================================================
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 
 DATA_FILE = ROOT / "data/processed/candidate_answers.jsonl"
 ANNOTATION_DIR = ROOT / "data/annotations"

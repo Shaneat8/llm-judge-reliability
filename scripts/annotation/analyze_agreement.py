@@ -13,7 +13,7 @@ from sklearn.metrics import (
 # Paths
 # --------------------------------------------------
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 ANNOTATION_DIR = ROOT / "data" / "annotations"
 OUTPUT_DIR = ROOT / "data" / "analysis"
 

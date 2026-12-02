@@ -2,7 +2,7 @@
 Experiment 1: Error analysis for the baseline LLM judge.
 
 Run from project root:
-    python scripts/analyze_judge_errors.py
+    python experiments/01_baseline/analyze_errors.py
 
 Reads:
     data/processed/candidate_answers.jsonl

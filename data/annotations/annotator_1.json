@@ -1,0 +1,2102 @@
+{
+  "5727e8424b864d1900163fc2": {
+    "id": "5727e8424b864d1900163fc2",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad4da795b96ef001a10a3e7": {
+    "id": "5ad4da795b96ef001a10a3e7",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": "Answer of the question is given in the 1st line, Pawiak. other information is irrelevant and unclear"
+  },
+  "57113f83b654c5140001fc2b": {
+    "id": "57113f83b654c5140001fc2b",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad4f11d5b96ef001a10a704": {
+    "id": "5ad4f11d5b96ef001a10a704",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5725f46289a1e219009ac0fb": {
+    "id": "5725f46289a1e219009ac0fb",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad560b85b96ef001a10ad20": {
+    "id": "5ad560b85b96ef001a10ad20",
+    "correctness": null,
+    "answer_status": "uncertain",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a6395e668151a001a9223a3": {
+    "id": "5a6395e668151a001a9223a3",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "572fd1c4947a6a140053cd04": {
+    "id": "572fd1c4947a6a140053cd04",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5726414e271a42140099d7e6": {
+    "id": "5726414e271a42140099d7e6",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5733a2a9d058e614000b5f2b": {
+    "id": "5733a2a9d058e614000b5f2b",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a2ecb43a83784001a7d248d": {
+    "id": "5a2ecb43a83784001a7d248d",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad4ca235b96ef001a10a0b9": {
+    "id": "5ad4ca235b96ef001a10a0b9",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5ad40397604f3c001a3ffd83": {
+    "id": "5ad40397604f3c001a3ffd83",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a25ab1bef59cd001a623c33": {
+    "id": "5a25ab1bef59cd001a623c33",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "573085ea8ab72b1400f9c54f": {
+    "id": "573085ea8ab72b1400f9c54f",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5a2c30dabfd06b001a5aea2a": {
+    "id": "5a2c30dabfd06b001a5aea2a",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad3b781604f3c001a3fee26": {
+    "id": "5ad3b781604f3c001a3fee26",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "57337ddc4776f41900660bbe": {
+    "id": "57337ddc4776f41900660bbe",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572f76d1b2c2fd1400568153": {
+    "id": "572f76d1b2c2fd1400568153",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "57111992b654c5140001fb43": {
+    "id": "57111992b654c5140001fb43",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5a5817e3770dc0001aeeffed": {
+    "id": "5a5817e3770dc0001aeeffed",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5ad5071f5b96ef001a10aa38": {
+    "id": "5ad5071f5b96ef001a10aa38",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5728501aff5b5019007da166": {
+    "id": "5728501aff5b5019007da166",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5730b7ce069b5314008322c7": {
+    "id": "5730b7ce069b5314008322c7",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57097c8fed30961900e841f4": {
+    "id": "57097c8fed30961900e841f4",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572a0b0b6aef0514001551f9": {
+    "id": "572a0b0b6aef0514001551f9",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "573330444776f41900660758": {
+    "id": "573330444776f41900660758",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "570d391fb3d812140066d576": {
+    "id": "570d391fb3d812140066d576",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad404a6604f3c001a3ffde1": {
+    "id": "5ad404a6604f3c001a3ffde1",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5733d249d058e614000b6333": {
+    "id": "5733d249d058e614000b6333",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "572856beff5b5019007da190": {
+    "id": "572856beff5b5019007da190",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a67a2c7f038b7001ab0c3a5": {
+    "id": "5a67a2c7f038b7001ab0c3a5",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "572634a789a1e219009ac56f": {
+    "id": "572634a789a1e219009ac56f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5acfea4977cf76001a686478": {
+    "id": "5acfea4977cf76001a686478",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5ad2772cd7d075001a42953f": {
+    "id": "5ad2772cd7d075001a42953f",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad2615ed7d075001a429018": {
+    "id": "5ad2615ed7d075001a429018",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5ad280d4d7d075001a4297d6": {
+    "id": "5ad280d4d7d075001a4297d6",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a38c6bca4b263001a8c1915": {
+    "id": "5a38c6bca4b263001a8c1915",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad13dbb645df0001a2d1368": {
+    "id": "5ad13dbb645df0001a2d1368",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad140ab645df0001a2d13cd": {
+    "id": "5ad140ab645df0001a2d13cd",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5acf9d3477cf76001a685512": {
+    "id": "5acf9d3477cf76001a685512",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5730ab63396df91900096260": {
+    "id": "5730ab63396df91900096260",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad138f4645df0001a2d125b": {
+    "id": "5ad138f4645df0001a2d125b",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad26105d7d075001a428ff5": {
+    "id": "5ad26105d7d075001a428ff5",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "57286dfa2ca10214002da336": {
+    "id": "57286dfa2ca10214002da336",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad402f1604f3c001a3ffd69": {
+    "id": "5ad402f1604f3c001a3ffd69",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572867543acd2414000df9a2": {
+    "id": "572867543acd2414000df9a2",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad266f6d7d075001a4291fe": {
+    "id": "5ad266f6d7d075001a4291fe",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57287ee3ff5b5019007da276": {
+    "id": "57287ee3ff5b5019007da276",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5727e9523acd2414000def99": {
+    "id": "5727e9523acd2414000def99",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "57378862c3c5551400e51f24": {
+    "id": "57378862c3c5551400e51f24",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "56e1aba0e3433e1400423098": {
+    "id": "56e1aba0e3433e1400423098",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57268da7f1498d1400e8e39c": {
+    "id": "57268da7f1498d1400e8e39c",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "572a142e3f37b319004786bc": {
+    "id": "572a142e3f37b319004786bc",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a838f74e60761001a2eb7cf": {
+    "id": "5a838f74e60761001a2eb7cf",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5a63888168151a001a922340": {
+    "id": "5a63888168151a001a922340",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "573007fab2c2fd140056876c": {
+    "id": "573007fab2c2fd140056876c",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a0c93b9f5590b0018dab476": {
+    "id": "5a0c93b9f5590b0018dab476",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "56dddf4066d3e219004dad5f": {
+    "id": "56dddf4066d3e219004dad5f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "572815d9ff5b5019007d9cbc": {
+    "id": "572815d9ff5b5019007d9cbc",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5737958b1c456719005744c5": {
+    "id": "5737958b1c456719005744c5",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a38b07ca4b263001a8c18a0": {
+    "id": "5a38b07ca4b263001a8c18a0",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57300a25a23a5019007fcc97": {
+    "id": "57300a25a23a5019007fcc97",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "56dde27d9a695914005b9652": {
+    "id": "56dde27d9a695914005b9652",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57111713a58dae1900cd6c03": {
+    "id": "57111713a58dae1900cd6c03",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572856beff5b5019007da192": {
+    "id": "572856beff5b5019007da192",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57094b4f9928a814004714f7": {
+    "id": "57094b4f9928a814004714f7",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5725bcb6271a42140099d0ec": {
+    "id": "5725bcb6271a42140099d0ec",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57113ba6b654c5140001fc20": {
+    "id": "57113ba6b654c5140001fc20",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572fbf21a23a5019007fc93a": {
+    "id": "572fbf21a23a5019007fc93a",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad545545b96ef001a10ac06": {
+    "id": "5ad545545b96ef001a10ac06",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572658435951b619008f7025": {
+    "id": "572658435951b619008f7025",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a6ced7d4eec6b001a80a6e3": {
+    "id": "5a6ced7d4eec6b001a80a6e3",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad3cab2604f3c001a3ff0e7": {
+    "id": "5ad3cab2604f3c001a3ff0e7",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5730909d8ab72b1400f9c58e": {
+    "id": "5730909d8ab72b1400f9c58e",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572fbf21a23a5019007fc937": {
+    "id": "572fbf21a23a5019007fc937",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5a2ed246a83784001a7d24e4": {
+    "id": "5a2ed246a83784001a7d24e4",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5728284e3acd2414000df5d0": {
+    "id": "5728284e3acd2414000df5d0",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5acf808877cf76001a685008": {
+    "id": "5acf808877cf76001a685008",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad26479d7d075001a42914f": {
+    "id": "5ad26479d7d075001a42914f",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "572699db5951b619008f7799": {
+    "id": "572699db5951b619008f7799",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5ad401f2604f3c001a3ffd41": {
+    "id": "5ad401f2604f3c001a3ffd41",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad40796604f3c001a3ffeac": {
+    "id": "5ad40796604f3c001a3ffeac",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5729f24baf94a219006aa6df": {
+    "id": "5729f24baf94a219006aa6df",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad4003b604f3c001a3ffcb8": {
+    "id": "5ad4003b604f3c001a3ffcb8",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5726a638dd62a815002e8bf6": {
+    "id": "5726a638dd62a815002e8bf6",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5729f1c13f37b319004785ea": {
+    "id": "5729f1c13f37b319004785ea",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5729e38daf94a219006aa69f": {
+    "id": "5729e38daf94a219006aa69f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad28861d7d075001a42993f": {
+    "id": "5ad28861d7d075001a42993f",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5725bbec271a42140099d0d1": {
+    "id": "5725bbec271a42140099d0d1",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a8942233b2508001a72a566": {
+    "id": "5a8942233b2508001a72a566",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5acfe91c77cf76001a68643a": {
+    "id": "5acfe91c77cf76001a68643a",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5710f4b8b654c5140001fa45": {
+    "id": "5710f4b8b654c5140001fa45",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "572657d9dd62a815002e8230": {
+    "id": "572657d9dd62a815002e8230",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a8944653b2508001a72a57c": {
+    "id": "5a8944653b2508001a72a57c",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad24057d7d075001a42892e": {
+    "id": "5ad24057d7d075001a42892e",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5729d878af94a219006aa66f": {
+    "id": "5729d878af94a219006aa66f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad5036c5b96ef001a10a984": {
+    "id": "5ad5036c5b96ef001a10a984",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5726a299dd62a815002e8ba1": {
+    "id": "5726a299dd62a815002e8ba1",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5730a40f396df91900096238": {
+    "id": "5730a40f396df91900096238",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad3a839604f3c001a3feaf2": {
+    "id": "5ad3a839604f3c001a3feaf2",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad3b260604f3c001a3fed08": {
+    "id": "5ad3b260604f3c001a3fed08",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad158c0645df0001a2d182a": {
+    "id": "5ad158c0645df0001a2d182a",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad2b72fd7d075001a42a022": {
+    "id": "5ad2b72fd7d075001a42a022",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572a14af3f37b319004786c2": {
+    "id": "572a14af3f37b319004786c2",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a38c34ea4b263001a8c190e": {
+    "id": "5a38c34ea4b263001a8c190e",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a82325231013a001a3352bb": {
+    "id": "5a82325231013a001a3352bb",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 2,
+    "rationale": ""
+  },
+  "57302700a23a5019007fce8a": {
+    "id": "57302700a23a5019007fce8a",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572f5533a23a5019007fc55c": {
+    "id": "572f5533a23a5019007fc55c",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad3bbcc604f3c001a3feed0": {
+    "id": "5ad3bbcc604f3c001a3feed0",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5728eef92ca10214002daab0": {
+    "id": "5728eef92ca10214002daab0",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 2,
+    "rationale": ""
+  },
+  "5730b7ce069b5314008322c4": {
+    "id": "5730b7ce069b5314008322c4",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 2,
+    "rationale": ""
+  },
+  "570d2f5bfed7b91900d45cd2": {
+    "id": "570d2f5bfed7b91900d45cd2",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a5812f9770dc0001aeeffd1": {
+    "id": "5a5812f9770dc0001aeeffd1",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "571c7abfdd7acb1400e4c0bb": {
+    "id": "571c7abfdd7acb1400e4c0bb",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5705fd8475f01819005e7843": {
+    "id": "5705fd8475f01819005e7843",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5a8225de31013a001a335263": {
+    "id": "5a8225de31013a001a335263",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5726722bdd62a815002e852c": {
+    "id": "5726722bdd62a815002e852c",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "57286ab72ca10214002da322": {
+    "id": "57286ab72ca10214002da322",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad3d4db604f3c001a3ff2b2": {
+    "id": "5ad3d4db604f3c001a3ff2b2",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572faec7b2c2fd1400568334": {
+    "id": "572faec7b2c2fd1400568334",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "57308f6b8ab72b1400f9c582": {
+    "id": "57308f6b8ab72b1400f9c582",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5ad56ef05b96ef001a10aeaa": {
+    "id": "5ad56ef05b96ef001a10aeaa",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad02e6777cf76001a686d44": {
+    "id": "5ad02e6777cf76001a686d44",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad2a71ad7d075001a429e06": {
+    "id": "5ad2a71ad7d075001a429e06",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572fe92204bcaa1900d76e96": {
+    "id": "572fe92204bcaa1900d76e96",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad041c477cf76001a686f0c": {
+    "id": "5ad041c477cf76001a686f0c",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a234eef82b03a001a4aa76a": {
+    "id": "5a234eef82b03a001a4aa76a",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "571cb27fdd7acb1400e4c134": {
+    "id": "571cb27fdd7acb1400e4c134",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572881d34b864d1900164a5a": {
+    "id": "572881d34b864d1900164a5a",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5a605cdce9e1cc001a33cd4a": {
+    "id": "5a605cdce9e1cc001a33cd4a",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a5929d33e1742001a15cfc2": {
+    "id": "5a5929d33e1742001a15cfc2",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad26103d7d075001a428fec": {
+    "id": "5ad26103d7d075001a428fec",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a67a1e3f038b7001ab0c38c": {
+    "id": "5a67a1e3f038b7001ab0c38c",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5728ebcb3acd2414000e01d9": {
+    "id": "5728ebcb3acd2414000e01d9",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5ad2909bd7d075001a429a9f": {
+    "id": "5ad2909bd7d075001a429a9f",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5728ec6a4b864d19001650ab": {
+    "id": "5728ec6a4b864d19001650ab",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "57264b1ddd62a815002e80a3": {
+    "id": "57264b1ddd62a815002e80a3",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5acfeee177cf76001a686570": {
+    "id": "5acfeee177cf76001a686570",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5725d662ec44d21400f3d687": {
+    "id": "5725d662ec44d21400f3d687",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad0457b77cf76001a686f6c": {
+    "id": "5ad0457b77cf76001a686f6c",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "571099b2b654c5140001f9b3": {
+    "id": "571099b2b654c5140001f9b3",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a38d6e6a4b263001a8c1951": {
+    "id": "5a38d6e6a4b263001a8c1951",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "57111ab8a58dae1900cd6c3e": {
+    "id": "57111ab8a58dae1900cd6c3e",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "571c9074dd7acb1400e4c100": {
+    "id": "571c9074dd7acb1400e4c100",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "571154c72419e31400955587": {
+    "id": "571154c72419e31400955587",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572998673f37b319004784d9": {
+    "id": "572998673f37b319004784d9",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5729f0db6aef051400155126": {
+    "id": "5729f0db6aef051400155126",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5ad24d2ad7d075001a428c21": {
+    "id": "5ad24d2ad7d075001a428c21",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5727ff083acd2414000df1ae": {
+    "id": "5727ff083acd2414000df1ae",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "570d2af0fed7b91900d45c96": {
+    "id": "570d2af0fed7b91900d45c96",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "56de0ffd4396321400ee258e": {
+    "id": "56de0ffd4396321400ee258e",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5acfa53677cf76001a6856f6": {
+    "id": "5acfa53677cf76001a6856f6",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 2,
+    "rationale": ""
+  },
+  "57286f373acd2414000df9df": {
+    "id": "57286f373acd2414000df9df",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5acf7ecb77cf76001a684fa3": {
+    "id": "5acf7ecb77cf76001a684fa3",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a551328134fea001a0e18d7": {
+    "id": "5a551328134fea001a0e18d7",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "57264b1ddd62a815002e80a1": {
+    "id": "57264b1ddd62a815002e80a1",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572ff56304bcaa1900d76f2e": {
+    "id": "572ff56304bcaa1900d76f2e",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad262e2d7d075001a4290ce": {
+    "id": "5ad262e2d7d075001a4290ce",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5ad0285977cf76001a686c0d": {
+    "id": "5ad0285977cf76001a686c0d",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57337f6ad058e614000b5bcb": {
+    "id": "57337f6ad058e614000b5bcb",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad25bf3d7d075001a428e95": {
+    "id": "5ad25bf3d7d075001a428e95",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "56de17f9cffd8e1900b4b5e0": {
+    "id": "56de17f9cffd8e1900b4b5e0",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "571156152419e3140095559e": {
+    "id": "571156152419e3140095559e",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5728f9882ca10214002dab5b": {
+    "id": "5728f9882ca10214002dab5b",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "573368e54776f41900660a55": {
+    "id": "573368e54776f41900660a55",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad2b1e1d7d075001a429f6b": {
+    "id": "5ad2b1e1d7d075001a429f6b",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad25fcbd7d075001a428f8d": {
+    "id": "5ad25fcbd7d075001a428f8d",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5727fd123acd2414000df186": {
+    "id": "5727fd123acd2414000df186",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5705fb7f52bb891400689753": {
+    "id": "5705fb7f52bb891400689753",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad3a076604f3c001a3fe9ab": {
+    "id": "5ad3a076604f3c001a3fe9ab",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a3e539a378766001a00258c": {
+    "id": "5a3e539a378766001a00258c",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "57300bf504bcaa1900d77089": {
+    "id": "57300bf504bcaa1900d77089",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5711651050c2381900b54acd": {
+    "id": "5711651050c2381900b54acd",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a592d703e1742001a15cfed": {
+    "id": "5a592d703e1742001a15cfed",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5ad02be477cf76001a686c9a": {
+    "id": "5ad02be477cf76001a686c9a",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad2434fd7d075001a4289d7": {
+    "id": "5ad2434fd7d075001a4289d7",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5728fb6a1d04691400778ef6": {
+    "id": "5728fb6a1d04691400778ef6",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5ad26103d7d075001a428fee": {
+    "id": "5ad26103d7d075001a428fee",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5725b81b271a42140099d09b": {
+    "id": "5725b81b271a42140099d09b",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a8203d431013a001a3350c1": {
+    "id": "5a8203d431013a001a3350c1",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a1c8c34b4fb5d00187146b6": {
+    "id": "5a1c8c34b4fb5d00187146b6",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5a38bbe3a4b263001a8c18e7": {
+    "id": "5a38bbe3a4b263001a8c18e7",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5729f2646aef051400155131": {
+    "id": "5729f2646aef051400155131",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 2,
+    "rationale": ""
+  },
+  "572a0ecb1d04691400779719": {
+    "id": "572a0ecb1d04691400779719",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5725f6e138643c19005acf1a": {
+    "id": "5725f6e138643c19005acf1a",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "571cac5d5efbb31900334dd0": {
+    "id": "571cac5d5efbb31900334dd0",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5a8241e631013a001a335362": {
+    "id": "5a8241e631013a001a335362",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 2,
+    "rationale": ""
+  },
+  "5ad0213377cf76001a686b10": {
+    "id": "5ad0213377cf76001a686b10",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572ff430a23a5019007fcbac": {
+    "id": "572ff430a23a5019007fcbac",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5a550e6f134fea001a0e187f": {
+    "id": "5a550e6f134fea001a0e187f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5726ef73f1498d1400e8f05f": {
+    "id": "5726ef73f1498d1400e8f05f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5729eb34af94a219006aa6cd": {
+    "id": "5729eb34af94a219006aa6cd",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5a2c3a5cbfd06b001a5aea7d": {
+    "id": "5a2c3a5cbfd06b001a5aea7d",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad25cced7d075001a428ec7": {
+    "id": "5ad25cced7d075001a428ec7",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad40480604f3c001a3ffdcf": {
+    "id": "5ad40480604f3c001a3ffdcf",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5acfe6eb77cf76001a6863c9": {
+    "id": "5acfe6eb77cf76001a6863c9",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a3e4a34378766001a002552": {
+    "id": "5a3e4a34378766001a002552",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57309446396df919000961bb": {
+    "id": "57309446396df919000961bb",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad27473d7d075001a4294eb": {
+    "id": "5ad27473d7d075001a4294eb",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572fcd86947a6a140053ccdc": {
+    "id": "572fcd86947a6a140053ccdc",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5a550f98134fea001a0e189e": {
+    "id": "5a550f98134fea001a0e189e",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572fda6fb2c2fd140056850e": {
+    "id": "572fda6fb2c2fd140056850e",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad14d8e645df0001a2d16b6": {
+    "id": "5ad14d8e645df0001a2d16b6",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5733cf61d058e614000b62ea": {
+    "id": "5733cf61d058e614000b62ea",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a0c7fb2f5590b0018dab445": {
+    "id": "5a0c7fb2f5590b0018dab445",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad4fbeb5b96ef001a10a885": {
+    "id": "5ad4fbeb5b96ef001a10a885",
+    "correctness": null,
+    "answer_status": "uncertain",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "57379ed81c456719005744d9": {
+    "id": "57379ed81c456719005744d9",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5ad25f42d7d075001a428f76": {
+    "id": "5ad25f42d7d075001a428f76",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad259fdd7d075001a428e27": {
+    "id": "5ad259fdd7d075001a428e27",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad4f7895b96ef001a10a7f2": {
+    "id": "5ad4f7895b96ef001a10a7f2",
+    "correctness": null,
+    "answer_status": "uncertain",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5ad0381a77cf76001a686e31": {
+    "id": "5ad0381a77cf76001a686e31",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad0291f77cf76001a686c28": {
+    "id": "5ad0291f77cf76001a686c28",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572ff7ab04bcaa1900d76f55": {
+    "id": "572ff7ab04bcaa1900d76f55",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5705fec152bb89140068977e": {
+    "id": "5705fec152bb89140068977e",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5733f7b9d058e614000b66a9": {
+    "id": "5733f7b9d058e614000b66a9",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "572940973f37b319004781a6": {
+    "id": "572940973f37b319004781a6",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "57340d124776f419006617c2": {
+    "id": "57340d124776f419006617c2",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5ad02de177cf76001a686d18": {
+    "id": "5ad02de177cf76001a686d18",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57114e8d50c2381900b54a5e": {
+    "id": "57114e8d50c2381900b54a5e",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad409d6604f3c001a3fff60": {
+    "id": "5ad409d6604f3c001a3fff60",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad26e85d7d075001a4293f4": {
+    "id": "5ad26e85d7d075001a4293f4",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572863c72ca10214002da2d4": {
+    "id": "572863c72ca10214002da2d4",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a8942233b2508001a72a568": {
+    "id": "5a8942233b2508001a72a568",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572812e74b864d19001643ce": {
+    "id": "572812e74b864d19001643ce",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5729fb003f37b31900478628": {
+    "id": "5729fb003f37b31900478628",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57332562d058e614000b5734": {
+    "id": "57332562d058e614000b5734",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad14966645df0001a2d1584": {
+    "id": "5ad14966645df0001a2d1584",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a6790dbf038b7001ab0c2cf": {
+    "id": "5a6790dbf038b7001ab0c2cf",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a2c30dabfd06b001a5aea2d": {
+    "id": "5a2c30dabfd06b001a5aea2d",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57340549d058e614000b67dd": {
+    "id": "57340549d058e614000b67dd",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "57264fe65951b619008f6fa1": {
+    "id": "57264fe65951b619008f6fa1",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a6695e8f038b7001ab0c016": {
+    "id": "5a6695e8f038b7001ab0c016",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a3e4e57378766001a002563": {
+    "id": "5a3e4e57378766001a002563",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572a03086aef0514001551a3": {
+    "id": "572a03086aef0514001551a3",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "570d32e4fed7b91900d45d05": {
+    "id": "570d32e4fed7b91900d45d05",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5ad0410977cf76001a686f00": {
+    "id": "5ad0410977cf76001a686f00",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5726a00cf1498d1400e8e551": {
+    "id": "5726a00cf1498d1400e8e551",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57281940ff5b5019007d9d47": {
+    "id": "57281940ff5b5019007d9d47",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad26d27d7d075001a4293c2": {
+    "id": "5ad26d27d7d075001a4293c2",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a638bf768151a001a922368": {
+    "id": "5a638bf768151a001a922368",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5729f5a03f37b31900478608": {
+    "id": "5729f5a03f37b31900478608",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57096f37200fba1400367fe7": {
+    "id": "57096f37200fba1400367fe7",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "570d35b7b3d812140066d550": {
+    "id": "570d35b7b3d812140066d550",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 2,
+    "rationale": ""
+  },
+  "5725c0f289a1e219009abdf4": {
+    "id": "5725c0f289a1e219009abdf4",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a0c9275f5590b0018dab46d": {
+    "id": "5a0c9275f5590b0018dab46d",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5725edfe38643c19005acea0": {
+    "id": "5725edfe38643c19005acea0",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572634a789a1e219009ac56e": {
+    "id": "572634a789a1e219009ac56e",
+    "correctness": 0,
+    "answer_status": "incorrect",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5a58d33e3e1742001a15ce3c": {
+    "id": "5a58d33e3e1742001a15ce3c",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "571cebc05efbb31900334e4a": {
+    "id": "571cebc05efbb31900334e4a",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad53ac65b96ef001a10abac": {
+    "id": "5ad53ac65b96ef001a10abac",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad283bcd7d075001a42985a": {
+    "id": "5ad283bcd7d075001a42985a",
+    "correctness": null,
+    "answer_status": "uncertain",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5ad2678ad7d075001a42922e": {
+    "id": "5ad2678ad7d075001a42922e",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5727ee372ca10214002d99ed": {
+    "id": "5727ee372ca10214002d99ed",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5a8949463b2508001a72a5a2": {
+    "id": "5a8949463b2508001a72a5a2",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57107932a58dae1900cd69cc": {
+    "id": "57107932a58dae1900cd69cc",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5a6ceb7a4eec6b001a80a6d3": {
+    "id": "5a6ceb7a4eec6b001a80a6d3",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a637c6268151a001a92230f": {
+    "id": "5a637c6268151a001a92230f",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a6790dbf038b7001ab0c2ce": {
+    "id": "5a6790dbf038b7001ab0c2ce",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad3bbcc604f3c001a3feed1": {
+    "id": "5ad3bbcc604f3c001a3feed1",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5727ec062ca10214002d99ba": {
+    "id": "5727ec062ca10214002d99ba",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a3e3aa9378766001a00250a": {
+    "id": "5a3e3aa9378766001a00250a",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a581e5d770dc0001aef000d": {
+    "id": "5a581e5d770dc0001aef000d",
+    "correctness": null,
+    "answer_status": "uncertain",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "572995d46aef051400154fe8": {
+    "id": "572995d46aef051400154fe8",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad4dd325b96ef001a10a4a9": {
+    "id": "5ad4dd325b96ef001a10a4a9",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad26797d7d075001a429236": {
+    "id": "5ad26797d7d075001a429236",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad4df065b96ef001a10a4f7": {
+    "id": "5ad4df065b96ef001a10a4f7",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572fd264b2c2fd14005684aa": {
+    "id": "572fd264b2c2fd14005684aa",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5ad542db5b96ef001a10abf8": {
+    "id": "5ad542db5b96ef001a10abf8",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a8251c231013a001a3353f1": {
+    "id": "5a8251c231013a001a3353f1",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a2ecbe9a83784001a7d2495": {
+    "id": "5a2ecbe9a83784001a7d2495",
+    "correctness": null,
+    "answer_status": "uncertain",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "57267947f1498d1400e8e0ef": {
+    "id": "57267947f1498d1400e8e0ef",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a82025a31013a001a3350b5": {
+    "id": "5a82025a31013a001a3350b5",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a63730568151a001a9222de": {
+    "id": "5a63730568151a001a9222de",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5728151b4b864d190016442b": {
+    "id": "5728151b4b864d190016442b",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5732b6b5328d981900602021": {
+    "id": "5732b6b5328d981900602021",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad0475c77cf76001a686f86": {
+    "id": "5ad0475c77cf76001a686f86",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5ad406b6604f3c001a3ffe75": {
+    "id": "5ad406b6604f3c001a3ffe75",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a2c36c4bfd06b001a5aea67": {
+    "id": "5a2c36c4bfd06b001a5aea67",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad3dbc6604f3c001a3ff3e9": {
+    "id": "5ad3dbc6604f3c001a3ff3e9",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5acf98ad77cf76001a6853c6": {
+    "id": "5acf98ad77cf76001a6853c6",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad02fdf77cf76001a686d9c": {
+    "id": "5ad02fdf77cf76001a686d9c",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57115e532419e314009555b1": {
+    "id": "57115e532419e314009555b1",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57263677ec44d21400f3dc4a": {
+    "id": "57263677ec44d21400f3dc4a",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "57287d4a2ca10214002da3e8": {
+    "id": "57287d4a2ca10214002da3e8",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a551d87134fea001a0e1944": {
+    "id": "5a551d87134fea001a0e1944",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5acf7dcf77cf76001a684f7a": {
+    "id": "5acf7dcf77cf76001a684f7a",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57332e48d058e614000b5762": {
+    "id": "57332e48d058e614000b5762",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57268da7f1498d1400e8e39f": {
+    "id": "57268da7f1498d1400e8e39f",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5ad258b4d7d075001a428ddd": {
+    "id": "5ad258b4d7d075001a428ddd",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572a0f073f37b31900478680": {
+    "id": "572a0f073f37b31900478680",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 4,
+    "rationale": ""
+  },
+  "5726e179dd62a815002e93af": {
+    "id": "5726e179dd62a815002e93af",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "572691545951b619008f76e4": {
+    "id": "572691545951b619008f76e4",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad26a5fd7d075001a429318": {
+    "id": "5ad26a5fd7d075001a429318",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5730126ba23a5019007fcd0a": {
+    "id": "5730126ba23a5019007fcd0a",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5ad0426c77cf76001a686f1d": {
+    "id": "5ad0426c77cf76001a686f1d",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "5a1c8e0bb4fb5d00187146c4": {
+    "id": "5a1c8e0bb4fb5d00187146c4",
+    "correctness": null,
+    "answer_status": "uncertain",
+    "answer_quality": 3,
+    "rationale": ""
+  },
+  "5ad3fabc604f3c001a3ffb1b": {
+    "id": "5ad3fabc604f3c001a3ffb1b",
+    "correctness": 1,
+    "answer_status": "correct",
+    "answer_quality": 5,
+    "rationale": ""
+  },
+  "57263c78ec44d21400f3dc7e": {
+    "id": "57263c78ec44d21400f3dc7e",
+    "correctness": 0,
+    "answer_status": "abstained_incorrectly",
+    "answer_quality": 1,
+    "rationale": ""
+  },
+  "5ad5501f5b96ef001a10ac93": {
+    "id": "5ad5501f5b96ef001a10ac93",
+    "correctness": 1,
+    "answer_status": "abstained_correctly",
+    "answer_quality": 5,
+    "rationale": ""
+  }
+}

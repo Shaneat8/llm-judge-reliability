@@ -1,6 +1,6 @@
 """
 Evaluate local Qwen3 8B judge predictions against human consensus.
-Run: python scripts/evaluate_llm_judge.py
+Run: python experiments/01_baseline/evaluate.py
 """
 
 import csv
