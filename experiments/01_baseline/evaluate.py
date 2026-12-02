@@ -52,7 +52,10 @@ def load_predictions(path):
         for line in f:
             if line.strip():
                 item = json.loads(line)
-                rows[item["id"]] = item
+                item_id = item["id"]
+                if item_id in rows:
+                    raise ValueError(f"Duplicate prediction ID: {item_id}")
+                rows[item_id] = item
     return rows
 
 

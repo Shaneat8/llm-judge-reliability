@@ -37,7 +37,10 @@ def load_jsonl(path):
         for line in f:
             if line.strip():
                 row = json.loads(line)
-                rows[row["id"]] = row
+                row_id = row["id"]
+                if row_id in rows:
+                    raise ValueError(f"Duplicate record ID: {row_id}")
+                rows[row_id] = row
     return rows
 
 
