@@ -1,0 +1,7 @@
+id,gold_first_choice,gold_second_choice,gold_first_selected_is_gold,gold_second_selected_is_gold
+5ad5071f5b96ef001a10aa38,a,b,True,True
+57340d124776f419006617c2,a,b,True,True
+572634a789a1e219009ac56e,b,a,False,False
+5ad2615ed7d075001a429018,a,b,True,True
+5ad26479d7d075001a42914f,a,b,True,True
+571156152419e3140095559e,b,a,False,False

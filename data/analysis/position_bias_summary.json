@@ -1,0 +1,21 @@
+{
+  "total_trials_saved": 12,
+  "complete_pairs": 6,
+  "incomplete_pairs": 0,
+  "valid_non_tie_trials": 12,
+  "first_position_selection_rate": 0.5,
+  "second_position_selection_rate": 0.5,
+  "gold_selection_rate_when_gold_first": 0.6666666666666666,
+  "gold_selection_rate_when_gold_second": 0.6666666666666666,
+  "paired_non_tie_pairs": 6,
+  "answer_flip_count_after_swap": 0,
+  "answer_flip_rate_after_swap": 0.0,
+  "selected_first_in_both_orders_count": 0,
+  "selected_first_in_both_orders_rate": 0.0,
+  "selected_second_in_both_orders_count": 0,
+  "selected_second_in_both_orders_rate": 0.0,
+  "choice_counts": {
+    "a": 6,
+    "b": 6
+  }
+}
