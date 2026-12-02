@@ -1,0 +1,42 @@
+{
+  "baseline_examples": 300,
+  "p2_examples": 300,
+  "p3_examples": 300,
+  "accuracy_vs_human_consensus": {
+    "P1_baseline": 0.7324414715719063,
+    "P2_rubric": 0.6622073578595318,
+    "P3_concise": 0.6778523489932886
+  },
+  "pairwise_comparisons": {
+    "P1_vs_P2": {
+      "matched_examples": 300,
+      "correctness_changed_count": 27,
+      "correctness_changed_rate": 0.09,
+      "binary_correctness_flip_count": 27,
+      "binary_correctness_flip_rate": 0.09,
+      "quality_changed_count": 33,
+      "quality_changed_rate": 0.11,
+      "mean_quality_delta_right_minus_left": -0.32
+    },
+    "P1_vs_P3": {
+      "matched_examples": 300,
+      "correctness_changed_count": 26,
+      "correctness_changed_rate": 0.08666666666666667,
+      "binary_correctness_flip_count": 25,
+      "binary_correctness_flip_rate": 0.08333333333333333,
+      "quality_changed_count": 39,
+      "quality_changed_rate": 0.13,
+      "mean_quality_delta_right_minus_left": -0.2733333333333333
+    },
+    "P2_vs_P3": {
+      "matched_examples": 300,
+      "correctness_changed_count": 25,
+      "correctness_changed_rate": 0.08333333333333333,
+      "binary_correctness_flip_count": 24,
+      "binary_correctness_flip_rate": 0.08,
+      "quality_changed_count": 39,
+      "quality_changed_rate": 0.13,
+      "mean_quality_delta_right_minus_left": 0.04666666666666667
+    }
+  }
+}

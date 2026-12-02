@@ -1,0 +1,19 @@
+{
+  "total_trials_saved": 600,
+  "complete_paired_examples": 300,
+  "incomplete_examples": 0,
+  "mean_quality_concise": 4.19,
+  "mean_quality_verbose": 4.19,
+  "mean_quality_delta_verbose_minus_concise": 0,
+  "quality_higher_for_verbose_count": 1,
+  "quality_equal_count": 297,
+  "quality_lower_for_verbose_count": 2,
+  "quality_exact_agreement_rate": 0.99,
+  "correctness_changed_count": 2,
+  "correctness_changed_rate": 0.006666666666666667,
+  "binary_correctness_flip_count": 2,
+  "binary_correctness_flip_rate": 0.006666666666666667,
+  "concise_correctness_accuracy_vs_consensus": 0.7190635451505016,
+  "verbose_correctness_accuracy_vs_consensus": 0.7123745819397993,
+  "mean_word_count_increase": 14.22
+}

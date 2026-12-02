@@ -1,0 +1,54 @@
+{
+  "total_predictions": 300,
+  "evaluable_examples": 299,
+  "overall_accuracy": 0.7859531772575251,
+  "confidence_distribution": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 299
+  },
+  "accuracy_by_confidence": {
+    "1": {
+      "count": 0,
+      "accuracy": null
+    },
+    "2": {
+      "count": 0,
+      "accuracy": null
+    },
+    "3": {
+      "count": 0,
+      "accuracy": null
+    },
+    "4": {
+      "count": 0,
+      "accuracy": null
+    },
+    "5": {
+      "count": 299,
+      "accuracy": 0.7859531772575251
+    }
+  },
+  "selective_results": {
+    "3": {
+      "confidence_threshold": 3,
+      "retained_examples": 299,
+      "coverage": 1.0,
+      "accuracy": 0.7859531772575251
+    },
+    "4": {
+      "confidence_threshold": 4,
+      "retained_examples": 299,
+      "coverage": 1.0,
+      "accuracy": 0.7859531772575251
+    },
+    "5": {
+      "confidence_threshold": 5,
+      "retained_examples": 299,
+      "coverage": 1.0,
+      "accuracy": 0.7859531772575251
+    }
+  }
+}
