@@ -257,7 +257,7 @@ The confidence experiment is included here as a supplementary result because all
 
 </details>
 
-## 6. Overall Findings
+## 7. Overall Findings
 
 The experiments reveal several important characteristics of the LLM-as-a-Judge system.
 
@@ -270,7 +270,7 @@ The experiments reveal several important characteristics of the LLM-as-a-Judge s
 
 Overall, the results suggest that an LLM judge can produce consistent evaluations while still making systematic errors. Reliability should therefore be examined through multiple dimensions, including repeatability, agreement with human judgments, sensitivity to prompt and presentation changes, and the usefulness of confidence estimates.
 
-## 7. Limitations
+## 8. Limitations
 
 - The experiments used a sample of 300 examples from one question-answering dataset.
 - The evaluation used one local judge model, `qwen3:8b`.
@@ -280,7 +280,7 @@ Overall, the results suggest that an LLM judge can produce consistent evaluation
 - The results may not generalize to other models, datasets, prompts, or evaluation tasks.
 - The prompt sensitivity and confidence experiments used modified prompts, so their accuracy values should not be treated as direct improvements over the baseline without considering the evaluation setup.
 
-## 8. Reproducibility
+## 9. Reproducibility
 
 The LLM judge runs locally using Ollama and the `qwen3:8b` model.
 
@@ -313,8 +313,73 @@ ollama pull qwen3:8b
 ```
 
 Ensure Ollama is running before executing the judge scripts.
+### Run the Experiments
 
-## 9. Project Structure
+Run the following commands from the repository root, in order. Ensure Ollama is running and the `qwen3:8b` model is available before starting.
+
+#### Experiment 01: Baseline
+
+```powershell
+python experiments/01_baseline/run.py
+python experiments/01_baseline/evaluate.py
+python experiments/01_baseline/analyze_errors.py
+```
+
+#### Experiment 02: Repeatability
+
+```powershell
+python experiments/02_repeatability/run.py
+python experiments/02_repeatability/analyze.py
+```
+
+#### Experiment 03: Position Bias
+
+```powershell
+python experiments/03_position_bias/run.py
+python experiments/03_position_bias/analyze.py
+```
+
+#### Experiment 04: Verbosity and Presentation Bias
+
+```powershell
+python experiments/04_verbosity_bias/run.py
+python experiments/04_verbosity_bias/analyze.py
+```
+
+#### Experiment 05: Prompt Sensitivity
+
+```powershell
+python experiments/05_prompt_sensitivity/run.py
+python experiments/05_prompt_sensitivity/analyze.py
+```
+
+#### Experiment 06: Confidence and Selective Evaluation
+
+```powershell
+python experiments/06_confidence_selective/run.py
+python experiments/06_confidence_selective/analyze.py
+```
+
+#### Regenerate Figures
+
+After the experiment analyses have completed:
+
+```powershell
+python scripts/create_figures.py
+```
+
+#### Optional: Regenerate the Dataset and Candidate Answers
+
+Run these only if you want to recreate the processed dataset and candidate answers:
+
+```powershell
+python scripts/data_pipeline/prepare_data.py
+python scripts/data_pipeline/generate_answers.py
+```
+
+**Note:** The experiment scripts may reuse existing prediction or result files. For a fresh run, back up the existing results first and follow each script's output/checkpoint behavior before removing or replacing files. Do not delete the human annotations or consensus files; they are the reference labels for the evaluation.
+
+## 10. Project Structure
 
 - `data/`: Dataset, processed examples, annotations, and analysis data.
 - `scripts/`: Data preparation and annotation utilities.
@@ -324,7 +389,7 @@ Ensure Ollama is running before executing the judge scripts.
 - `docs/`: Annotation guidelines, experimental protocol, and results summary.
 - `tests/`: Project tests.
 
-## 10. Research Scope
+## 11. Research Scope
 
 This project studies the reliability and bias of LLM-based evaluation for question answering.
 

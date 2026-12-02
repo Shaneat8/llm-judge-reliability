@@ -11,12 +11,11 @@ from tqdm import tqdm
 # Configuration
 # --------------------------------------------------
 
-INPUT_FILE = Path("data/processed/qa_dataset.jsonl")
+ROOT = Path(__file__).resolve().parents[2]
 
-OUTPUT_FILE = Path(
-    "data/processed/candidate_answers.jsonl"
-)
+INPUT_FILE = ROOT / "data" / "processed" / "qa_dataset.jsonl"
 
+OUTPUT_FILE = ROOT / "data" / "processed" / "candidate_answers.jsonl"
 MODEL_NAME = "deepset/roberta-base-squad2"
 
 # Keep this fixed for reproducibility.

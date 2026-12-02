@@ -17,7 +17,9 @@ TOTAL_QUESTIONS = 300
 DEV_SIZE = 60
 EVAL_SIZE = TOTAL_QUESTIONS - DEV_SIZE
 
-OUTPUT_DIR = Path("data/processed")
+ROOT = Path(__file__).resolve().parents[2]
+
+OUTPUT_DIR = ROOT / "data" / "processed"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
@@ -165,7 +167,7 @@ with open(output_file, "w", encoding="utf-8") as f:
 # 10. Save selected question IDs
 # --------------------------------------------------
 
-ids_file = Path("data/selection_ids.csv")
+ids_file = ROOT / "data" / "selection_ids.csv"
 
 ids_file.parent.mkdir(
     parents=True,
