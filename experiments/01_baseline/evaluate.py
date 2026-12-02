@@ -16,7 +16,7 @@ from sklearn.metrics import (
     mean_absolute_error,
 )
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 PREDICTIONS_FILE = ROOT / "data" / "processed" / "llm_judge_predictions.jsonl"
 CONSENSUS_FILE = ROOT / "data" / "annotations" / "consensus_annotations_all_300.json"
 RESULTS_FILE = ROOT / "data" / "analysis" / "llm_judge_baseline_results.json"

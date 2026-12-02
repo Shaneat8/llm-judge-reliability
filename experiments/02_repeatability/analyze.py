@@ -17,7 +17,7 @@ from pathlib import Path
 
 from sklearn.metrics import cohen_kappa_score
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 RUN_FILES = {
     "run_1": ROOT / "data" / "processed" / "llm_judge_predictions.jsonl",

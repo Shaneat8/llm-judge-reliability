@@ -21,7 +21,7 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 CANDIDATES_FILE = ROOT / "data" / "processed" / "candidate_answers.jsonl"
 PREDICTIONS_FILE = ROOT / "data" / "processed" / "llm_judge_predictions.jsonl"
