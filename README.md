@@ -317,6 +317,14 @@ ollama pull qwen3:8b
 
 Ensure Ollama is running before executing the judge scripts.
 
+Capture the environment and local model details before running the experiments:
+
+```powershell
+python scripts/reproducibility/capture_environment.py
+```
+
+The script writes `results/logs/environment_manifest.json`. Keep that manifest with the experiment outputs when sharing or archiving a run.
+
 ### Reproducibility note
 
 `requirements.txt` specifies compatible version ranges rather than a fully locked environment. The exact Python package versions, Ollama version, and Qwen model digest used for the reported results were not recorded in a lockfile or run manifest. Consequently, the repository provides the data and setup instructions, but exact environment-level reproduction may vary. Do not treat a newly pulled `qwen3:8b` tag as guaranteed to be the same model build as the original run.
