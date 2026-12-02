@@ -30,7 +30,7 @@ MAX_ANSWER_LENGTH = 100
 if not INPUT_FILE.exists():
     raise FileNotFoundError(
         f"Dataset not found: {INPUT_FILE}\n"
-        "Run scripts/prepare_data.py first."
+        "Run scripts/data_pipeline/prepare_data.py first."
     )
 
 

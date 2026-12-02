@@ -22,6 +22,8 @@ Candidate answers were generated using the `deepset/roberta-base-squad2` questio
 
 Each example contains a question, context, reference answer(s), and a candidate answer to be evaluated.
 
+The prepared sample is labeled as 60 development examples and 240 evaluation examples. **The reported experiments in this repository were run on the full 300-example sample**, so the 240-example portion should not be described as an untouched held-out test set. The split labels are retained in the data for transparency; the reported results have not been recomputed using only the evaluation split.
+
 ## 3. Human Evaluation
 
 Two human annotators independently evaluated all 300 examples.
@@ -257,7 +259,7 @@ The confidence experiment is included here as a supplementary result because all
 
 </details>
 
-## 6. Overall Findings
+## 7. Overall Findings
 
 The experiments reveal several important characteristics of the LLM-as-a-Judge system.
 
@@ -270,9 +272,10 @@ The experiments reveal several important characteristics of the LLM-as-a-Judge s
 
 Overall, the results suggest that an LLM judge can produce consistent evaluations while still making systematic errors. Reliability should therefore be examined through multiple dimensions, including repeatability, agreement with human judgments, sensitivity to prompt and presentation changes, and the usefulness of confidence estimates.
 
-## 7. Limitations
+## 8. Limitations
 
 - The experiments used a sample of 300 examples from one question-answering dataset.
+- Although the prepared data labels 60 examples as development and 240 as evaluation, the reported experiments used all 300 examples; the evaluation subset was therefore not an untouched holdout.
 - The evaluation used one local judge model, `qwen3:8b`.
 - The position bias experiment had only six eligible pairs.
 - The verbosity experiment used a fixed wrapper and did not isolate every possible form of verbosity or framing bias.
@@ -280,7 +283,7 @@ Overall, the results suggest that an LLM judge can produce consistent evaluation
 - The results may not generalize to other models, datasets, prompts, or evaluation tasks.
 - The prompt sensitivity and confidence experiments used modified prompts, so their accuracy values should not be treated as direct improvements over the baseline without considering the evaluation setup.
 
-## 8. Reproducibility
+## 9. Reproducibility
 
 The LLM judge runs locally using Ollama and the `qwen3:8b` model.
 
@@ -314,7 +317,11 @@ ollama pull qwen3:8b
 
 Ensure Ollama is running before executing the judge scripts.
 
-## 9. Project Structure
+### Reproducibility note
+
+`requirements.txt` specifies compatible version ranges rather than a fully locked environment. The exact Python package versions, Ollama version, and Qwen model digest used for the reported results were not recorded in a lockfile or run manifest. Consequently, the repository provides the data and setup instructions, but exact environment-level reproduction may vary. Do not treat a newly pulled `qwen3:8b` tag as guaranteed to be the same model build as the original run.
+
+## 10. Project Structure
 
 - `data/`: Dataset, processed examples, annotations, and analysis data.
 - `scripts/`: Data preparation and annotation utilities.

@@ -4,11 +4,5 @@ __pycache__/
 
 .env
 
-data/raw/
-data/processed/
-data/annotations/
-
-results/logs/
 .ipynb_checkpoints/
-
 .DS_Store
