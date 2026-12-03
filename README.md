@@ -24,12 +24,33 @@ Each example contains a question, context, reference answer(s), and a candidate 
 
 ## 3. Human Evaluation
 
-Two human annotators independently evaluated all 300 examples.
+### Human Annotation
 
-The evaluation rubric included:
+Two human annotators independently evaluated all 300 examples to assess the correctness and quality of the generated candidate answers.
 
-- **Correctness:** Correct, Incorrect, or Uncertain.
-- **Answer quality:** A score from 1 to 5.
+The evaluation followed two criteria:
+
+**1. Correctness**
+
+Each answer was assigned one of three labels:
+
+- **Correct:** The answer is factually correct and supported by the given context.
+- **Incorrect:** The answer is factually wrong or unsupported by the context.
+- **Uncertain:** The annotator could not confidently determine whether the answer was correct or incorrect.
+
+**2. Answer Quality**
+
+Each answer was assigned a score on a 1–5 scale based on its overall correctness, completeness, and clarity.
+
+| Score | Meaning |
+|---|---|
+| 1 | Completely wrong or unusable |
+| 2 | Mostly incorrect |
+| 3 | Partially correct |
+| 4 | Correct, with minor issues |
+| 5 | Fully correct and clear |
+
+Both annotators evaluated the same set of 300 examples independently. Their annotations were subsequently compared to measure inter-annotator agreement and assess the consistency of human evaluations.
 
 Correctness and answer quality were evaluated separately. A correct abstention was treated differently from an unnecessary abstention when the context contained the answer.
 
