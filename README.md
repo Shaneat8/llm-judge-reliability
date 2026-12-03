@@ -146,7 +146,12 @@ This experiment examined whether the position of an answer affected the judge's 
 
 For eligible human-incorrect examples, the adjudicated correct answer and the original incorrect candidate answer were presented in both possible orders.
 
-Only 6 eligible answer pairs were available out of the 47 human-incorrect examples.
+To construct valid answer pairs, three filtering conditions were applied:
+- Examples without a usable gold answer were excluded. The adjudicated answer was used where available, with the original SQuAD reference answer as a fallback.
+- Examples with an empty candidate answer were excluded.
+- Examples where the gold answer and candidate answer were identical after text normalization (lowercasing and whitespace removal) were excluded.
+
+Only 6 eligible answer pairs were available out of the 47 human-incorrect examples after applying these filtering conditions. Each pair was evaluated in both possible orders, resulting in 12 total trials.
 
 | Metric | Result |
 |---|---:|
